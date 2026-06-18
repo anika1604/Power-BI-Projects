@@ -122,16 +122,6 @@ electrohub-powerbi/
 
 ---
 
-## 📸 Screenshots
-
-> *(Add screenshots of your dashboard pages here)*
-
-| Overview | Product Performance |
-|---|---|
-| ![Overview](screenshots/overview.png) | ![Products](screenshots/product_performance.png) |
-
----
-
 ## 💡 Key DAX Measures Used
 
 ```dax
